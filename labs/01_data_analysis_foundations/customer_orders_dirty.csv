@@ -1,0 +1,26 @@
+order_id,customer_name,city,age,order_amount,category,order_date,payment_status
+1001,Aarav Sharma,Mumbai,25,1200,Electronics,2026-01-05,Paid
+1002,Diya Patel,Delhi,28,850,Fashion,2026-01-07,Paid
+1003,Rohan Verma,bengaluru,31,640,Home,2026-01-08,Pending
+1004,Meera Iyer,Chennai,27,1500,Electronics,2026-01-09,Paid
+1005,Kabir Khan,Hyderabad,,990,Fashion,2026-01-10,Paid
+1006,Anaya Singh,Pune,24,430,Books,2026-01-11,Cancelled
+1007,Vihaan Gupta,Kolkata,29,760,Home,2026-01-12,Paid
+1008,Saanvi Jain,Ahmedabad,26,,Beauty,2026-01-13,Pending
+1009,Arjun Nair, Mumbai,32,2200,Electronics,2026-01-14,Paid
+1010,Isha Das,Jaipur,23,510,Books,2026-01-15,Paid
+1011,Tara Mehta,Delhi,23,510,Books,2026-01-15,Paid
+1012,Dev Roy,Lucknow,35,0,Grocery,2026-01-16,paid
+1013,Riya Sen,Surat,21,680,Fashion,2026-01-17,Paid
+1014,Yash Malhotra,Noida,30,920,Home,2026-01-18,Pending
+1015,Navya Rao,Chandigarh,27,1100,Electronics,2026-01-19,Paid
+1016,Krish Bansal,Indore,,570,Books,2026-01-20,Cancelled
+1017,Myra Thomas,Nagpur,26,1250,Electronics,2026-01-21,Paid
+1018,Shaurya Gill,Patna,28,760,Home,2026-01-22,Pending
+1019,Kiara Kapoor,Goa,22,450,Beauty,2026-01-23,
+1020,Aditya Joshi,Nashik,34,1750,Electronics,2026-01-24,Paid
+1021,Aarav Sharma,Mumbai,25,1200,Electronics,2026-01-05,Paid
+1022,Diya Patel,DELHI,28,850,Fashion,2026-01-07,Paid
+1023,Rohan Verma,Bengaluru,31,640,Home,2026-01-08,Pending
+1024,Meera Iyer,Chennai,27,1500,Electronics,2026/01/09,Paid
+1025,Unknown,,40,300,Grocery,2026-01-25,Pending
